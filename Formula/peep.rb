@@ -2,28 +2,28 @@
 class Peep < Formula
   desc "Terminal file explorer with media, Markdown and Mermaid previews"
   homepage "https://github.com/lancekrogers/peep"
-  version "0.3.0"
+  version "0.3.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/lancekrogers/peep/releases/download/v0.3.0/peep_0.3.0_darwin_arm64.tar.gz"
-      sha256 "3be26fe12de56920fc743b2f489cce4ccb555e1aa287192aa4c9b23c6fc54e84"
+      url "https://github.com/lancekrogers/peep/releases/download/v0.3.1/peep_0.3.1_darwin_arm64.tar.gz"
+      sha256 "abf1d4063cd3d6b4ea7dfbc30920fae1a06d252eae8997c5050bd59896058355"
     end
     on_intel do
-      url "https://github.com/lancekrogers/peep/releases/download/v0.3.0/peep_0.3.0_darwin_amd64.tar.gz"
-      sha256 "ab3dfc72456776a36e6f19814b88aa5c33e9cb322a1d887db24ee73868879cfa"
+      url "https://github.com/lancekrogers/peep/releases/download/v0.3.1/peep_0.3.1_darwin_amd64.tar.gz"
+      sha256 "55c4985832420d25b4dafcc1752fffb46d62dab9330f203d2f5d533263949701"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/lancekrogers/peep/releases/download/v0.3.0/peep_0.3.0_linux_arm64.tar.gz"
-      sha256 "67c27b4668caa09c0c7ac54baac9216e1ede1e4c418d2368f89123ab5fe364bd"
+      url "https://github.com/lancekrogers/peep/releases/download/v0.3.1/peep_0.3.1_linux_arm64.tar.gz"
+      sha256 "a9053b68184150459c752fe0a64e1758f80bcba01cb5f88f414152a04b409056"
     end
     on_intel do
-      url "https://github.com/lancekrogers/peep/releases/download/v0.3.0/peep_0.3.0_linux_amd64.tar.gz"
-      sha256 "c9b852d8022a93eb679e1ee2fb3e1a53ff698eb6b4c33c988878a99718d01f4f"
+      url "https://github.com/lancekrogers/peep/releases/download/v0.3.1/peep_0.3.1_linux_amd64.tar.gz"
+      sha256 "44f5dfee9946bfdc747eac459de838ae70c932ac95d8102285e1e35aebf4fe7c"
     end
   end
 
